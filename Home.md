@@ -1,6 +1,6 @@
 DetaORM is a simple library designed to make working with Deta's [Base](https://docs.deta.sh/docs/base/about)s easier.
 
-To the right, there are a series of pages providing details on different features of DetaORM. Below, you can find a basic example of how DetaORM is used.
+To the right, there is a list of pages providing details on different features of DetaORM. Below, you can find a basic example of how DetaORM is used.
 
 ```py
 from __future__ import annotations
