@@ -4,4 +4,5 @@
 <summary>Bases</summary>
 
 * [[Creating a Base|Creating a Base]]
+* [[Connecting to DetaBase|Connecting to DetaBase]]
 </details>
